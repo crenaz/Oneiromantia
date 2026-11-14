@@ -27,3 +27,11 @@ packages = [
 [tool.hatch.build.targets.wheel.force-include]
 "../../packages/prompts/oneiromantia_art_spec.py" = "oneiromantia_art_spec.py"
 
+[tool.uv]
+override-dependencies = [
+    "filelock>=4.2.1",
+    "opentelemetry-api>=1.45.2",
+    "opentelemetry-sdk>=1.45.2",
+    "opentelemetry-semantic-conventions>=0.66b2",
+]
+
